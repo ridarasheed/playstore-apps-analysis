@@ -1,4 +1,4 @@
-# playstore-apps-analysis
+# Google Play Store Apps Analysis
 
 ## Dataset Overview
 
